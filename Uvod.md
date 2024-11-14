@@ -1,8 +1,8 @@
-# **Pozdravljeni v _"IMEPROJEKTA"_ - Spletna Skupnost za Igralce**
+# **Pozdravljeni v _GameHaven_ - Spletna Skupnost za Igralce**
 ### **O Projektu**
-***"IMEPROJEKTA"*** je Spletna Skupnost za Igralce, ki omogoča povezovanje, deljenje in raziskovanje novih iger z podobno miselnimi posamezniki. Naš projekt cilja k ustvaritvi statične spletne strani, ki bo povezala igralce v eno veliko skupnost.
+***GameHaven*** je Spletna Skupnost za Igralce, ki omogoča povezovanje, deljenje in raziskovanje novih iger z podobno miselnimi posamezniki. Naš projekt cilja k ustvaritvi statične spletne strani, ki bo povezala igralce v eno veliko skupnost.
 ### **Razlog izbire tega projekta**
-Za izdel+avo Spletne Skupnosti za Igralce smo se odločili zaradi našega skupnega interesa v računalniške igre in ker se zavedamo pomembnosti platforme, kjer si lahko igralci izmenjujejo svoja mnenja in izkušnje.
+Za izdelavo Spletne Skupnosti za Igralce smo se odločili zaradi našega skupnega interesa v računalniške igre in ker se zavedamo pomembnosti platforme, kjer si lahko igralci izmenjujejo svoja mnenja in izkušnje.
 ### **Objektivi Projekta**
 + Ustvariti uporabnikom prijazno platformo za komuniciranje z uporabniku prijaznim vmesnikom.
 + Povezovanje raznih igralcev iz raznih platform in generacij.
